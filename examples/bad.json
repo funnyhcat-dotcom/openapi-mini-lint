@@ -1,0 +1,12 @@
+{
+  "openapi": "3.0.0",
+  "info": { "title": "Bad API" },
+  "paths": {
+    "users/{id}": {
+      "get": {
+        "parameters": [{ "name": "id", "in": "path", "schema": { "type": "string" } }],
+        "responses": { "404": { "description": "Missing" } }
+      }
+    }
+  }
+}

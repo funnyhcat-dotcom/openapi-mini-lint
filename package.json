@@ -1,0 +1,21 @@
+{
+  "name": "openapi-mini-lint",
+  "version": "0.1.0",
+  "description": "Tiny OpenAPI linter for common documentation quality issues.",
+  "type": "module",
+  "bin": {
+    "openapi-mini-lint": "bin/openapi-mini-lint.js",
+    "oas-mini-lint": "bin/openapi-mini-lint.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node bin/openapi-mini-lint.js --help && node bin/openapi-mini-lint.js examples/good.json && node bin/openapi-mini-lint.js examples/bad.json --format json > /tmp/openapi-mini-lint.json && node -e \"JSON.parse(require('fs').readFileSync('/tmp/openapi-mini-lint.json','utf8'))\""
+  },
+  "keywords": ["openapi", "swagger", "lint", "api", "documentation", "cli", "developer-tools"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/openapi-mini-lint.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/openapi-mini-lint/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/openapi-mini-lint#readme"
+}
